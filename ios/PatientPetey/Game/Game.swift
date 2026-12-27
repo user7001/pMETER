@@ -71,7 +71,7 @@ struct Game: View {
                         .contentShape(Rectangle()).overlay(Rectangle().strokeBorder(aqua,lineWidth:2))
                 }
                 HStack {
-                    Button(sound ? "SOUND ON" : "SOUND OFF") { sound.toggle(); audio.stop() }.frame(height:44)
+                    Button(sound ? "SOUND ON" : "SOUND OFF") { sound.toggle(); if sound { audio.play(false) } else { audio.stop() } }.frame(height:44)
                     Spacer()
                     Button("RESET",action:reset).frame(height:44)
                 }.font(.custom("IBMPlexMono-SemiBold",size:max(14,w*0.043)))
@@ -96,12 +96,24 @@ struct Game: View {
 }
 
 final class Effects {
-    private let players = ["tap","limit"].map { name -> AVAudioPlayer? in
+    private lazy var players = ["tap","limit"].map { name -> AVAudioPlayer? in
         guard let url = Bundle.main.url(forResource:name,withExtension:"wav") else { return nil }
         let p = try? AVAudioPlayer(contentsOf:url)
         p?.prepareToPlay()
         return p
     }
     func stop() { players.forEach { $0?.stop(); $0?.currentTime = 0 } }
-    func play(_ full: Bool) { stop(); players[full ? 1 : 0]?.play() }
+    func play(_ full: Bool) {
+        let session = AVAudioSession.sharedInstance()
+        do {
+            if session.category != .playback || !session.categoryOptions.contains(.mixWithOthers) {
+                try session.setCategory(.playback, mode: .default, options: [.mixWithOthers])
+            }
+            try session.setActive(true)
+        } catch {
+            print("Audio session unavailable", error)
+        }
+        stop()
+        players[full ? 1 : 0]?.play()
+    }
 }
