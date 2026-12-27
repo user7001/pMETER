@@ -1,0 +1,18 @@
+// !$*UTF8*$!
+{archiveVersion = 1; classes = {}; objectVersion = 77; objects = {
+AB00000000000000000000A1 = {isa = PBXProject; buildConfigurationList = AB00000000000000000000B1; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = AB00000000000000000000A2; productRefGroup = AB00000000000000000000A3; targets = (AB00000000000000000000A4); };
+AB00000000000000000000A2 = {isa = PBXGroup; children = (AB00000000000000000000A5,AB00000000000000000000A3); sourceTree = "<group>"; };
+AB00000000000000000000A3 = {isa = PBXGroup; children = (AB00000000000000000000A6); name = Products; sourceTree = "<group>"; };
+AB00000000000000000000A4 = {isa = PBXNativeTarget; buildConfigurationList = AB00000000000000000000B2; buildPhases = (AB00000000000000000000C1,AB00000000000000000000C2,AB00000000000000000000C3); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (AB00000000000000000000A5); name = PatientPetey; productName = PatientPetey; productReference = AB00000000000000000000A6; productType = "com.apple.product-type.application"; };
+AB00000000000000000000A5 = {isa = PBXFileSystemSynchronizedRootGroup; path = Game; sourceTree = "<group>"; };
+AB00000000000000000000A6 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = PatientPetey.app; sourceTree = BUILT_PRODUCTS_DIR; };
+AB00000000000000000000B1 = {isa = XCConfigurationList; buildConfigurations = (AB00000000000000000000D1,AB00000000000000000000D2); defaultConfigurationName = Release; };
+AB00000000000000000000B2 = {isa = XCConfigurationList; buildConfigurations = (AB00000000000000000000D3,AB00000000000000000000D4); defaultConfigurationName = Release; };
+AB00000000000000000000C1 = {isa = PBXSourcesBuildPhase; files = (); buildActionMask = 2147483647; };
+AB00000000000000000000C2 = {isa = PBXFrameworksBuildPhase; files = (); buildActionMask = 2147483647; };
+AB00000000000000000000C3 = {isa = PBXResourcesBuildPhase; files = (); buildActionMask = 2147483647; };
+AB00000000000000000000D1 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; };
+AB00000000000000000000D2 = {isa = XCBuildConfiguration; name = Release; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; }; };
+AB00000000000000000000D3 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {PRODUCT_NAME = PatientPetey; PRODUCT_BUNDLE_IDENTIFIER = co.isaaclee.PatientPetey; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "ISAAC'S PATIENCE METER"; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; CODE_SIGN_STYLE = Automatic;}; };
+AB00000000000000000000D4 = {isa = XCBuildConfiguration; name = Release; buildSettings = {PRODUCT_NAME = PatientPetey; PRODUCT_BUNDLE_IDENTIFIER = co.isaaclee.PatientPetey; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "ISAAC'S PATIENCE METER"; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; CODE_SIGN_STYLE = Automatic;}; };
+}; rootObject = AB00000000000000000000A1; }
