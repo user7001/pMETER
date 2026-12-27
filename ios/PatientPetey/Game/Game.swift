@@ -64,8 +64,9 @@ struct Game: View {
                     .animation(.easeOut(duration:0.14),value:count)
                 }
                 Button(action:press) {
-                    Text(full ? "PLAY AGAIN" : "PUSH ISAAC'S PATIENCE")
-                        .font(.custom("IBMPlexMono-SemiBold",size:w*0.063))
+                    Text(full ? "PLAY AGAIN" : "TEST ISAAC'S PATIENCE (don't)")
+                        .font(.custom("IBMPlexMono-SemiBold",size:w*(full ? 0.063 : 0.05)))
+                        .lineLimit(1).minimumScaleFactor(0.85)
                         .frame(width:w,height:max(46,w*0.16))
                         .contentShape(Rectangle()).overlay(Rectangle().strokeBorder(aqua,lineWidth:2))
                 }
